@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'https://help-hub-ai-hackaton.vercel.app';
+const API_URL = 'https://19th-march-hackkaton-backend.vercel.app';
 
 const API = axios.create({
     baseURL: API_URL,
